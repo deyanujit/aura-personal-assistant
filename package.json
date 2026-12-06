@@ -1,0 +1,8 @@
+{
+  "name": "aura-personal-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Android-first personal AI assistant with a five-role agent architecture",
+  "scripts": { "dev": "vercel dev", "start": "vercel dev" },
+  "engines": { "node": ">=20" }
+}
